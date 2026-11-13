@@ -10,3 +10,58 @@
    Last Updated: 2025-11-18 (yyyy-mm-dd)
 ===============================================================================*/
 
+:root {
+  --color-slate-300: hsl(212, 45%, 89%);
+  --color-slate-500: hsl(216, 15%, 48%);
+  --color-slate-900: hsl(218, 44%, 22%);
+
+  --color-white: hsl(0, 0%, 100%);
+
+  --font-size: 15px;
+
+  --font-regular: 400;
+  --font-normal: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+
+  --padding-d: 16px;
+  --padding-l: 40px;
+
+  --border-radius: 1.33rem;
+}
+
+.flexbox-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--font-size);
+  background-color: var(--color-slate-300);
+}
+
+.card {
+  width: 320px;
+  height: 499px;
+
+  padding: var(--padding-d);
+  padding-bottom: var(--padding-l);
+
+  border-radius: var(--border-radius);
+
+  background-color: var(--color-white);
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card-img-container {
+  width: 100%;
+}
+
+.card-img {
+  width: 100%
+}

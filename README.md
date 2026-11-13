@@ -29,6 +29,8 @@ Starting on the learning path as a completionist. I am already proficient in a l
 
 ## My process
 
+I like to use CSS custom properties (variables) when I can. I converted the styles and put them in `:root`;
+
 ### Built with
 
 - Semantic HTML5 markup
