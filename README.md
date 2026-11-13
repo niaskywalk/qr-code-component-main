@@ -1,11 +1,11 @@
 # Frontend Mentor - QR code component solution
 
-This is a solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is my solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
 - [Overview](#overview)
-  - [Screenshot](#screenshot)
+  - [Screenshots](#screenshots)
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
@@ -13,23 +13,29 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 ## Overview
-Starting on the learning path as a completionist. I am already proficient in a lot of things, but this will help to refine my note taking, my documentation and get some fun projects on my GitHub.
 
-### Screenshot
+I'm starting on the Frontend Mentor learning path as a completionist. I'm already proficient in a lot of things, but working through these challenges will help me refine my note-taking and documentation, and put some fun projects on my GitHub.
 
-![](./screenshot.jpg)
+### Screenshots
+
+**Desktop**
+
+![Desktop screenshot of the QR code component](./images/desktop-screenshot.png)
+
+**Mobile**
+
+![Mobile screenshot of the QR code component](./images/mobile-screenshot.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub repository](https://github.com/niaskywalk/qr-code-component-main)
+- Live Site URL: [GitHub Pages](https://niaskywalk.github.io/qr-code-component-main/)
 
 ## My process
 
-I like to use CSS custom properties (variables) when I can. I converted the styles and put them in `:root`;
+I like to use CSS custom properties (variables) when I can. I converted the styles provided in the design into custom properties in `:root` so they would be easier to manage and reuse.
 
 ### Built with
 
@@ -40,38 +46,17 @@ I like to use CSS custom properties (variables) when I can. I converted the styl
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+When I first started this project in **November 2025**, design tokens were new to me. They gave me a more structured way to work with the values provided in a design file instead of scattering those values throughout my CSS.
 
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
-```
-
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
-
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+When I returned to the challenge in **November 2026**, I wanted a straightforward coding exercise. I refined the page and revisited the tokens I had pulled from the Figma file, making the implementation cleaner and more consistent.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+I want to keep improving how I translate Figma specifications into HTML and CSS, particularly how I interpret and organize design tokens. These smaller challenges are also an opportunity to build a consistent habit of documenting my work.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [Frontend Mentor](https://www.frontendmentor.io/) — The challenge brief, Figma design files, and provided assets were the reference for this project.
 
 ## Author
 
