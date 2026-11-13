@@ -17,51 +17,74 @@
 
   --color-white: hsl(0, 0%, 100%);
 
-  --font-size: 15px;
+  --font-family-main: "Outfit", sans-serif;
 
   --font-regular: 400;
   --font-normal: 500;
   --font-semibold: 600;
   --font-bold: 700;
 
+  --text-size-strong: 22px;
+  --text-size-normal: 15px;
 
-  --padding-d: 16px;
-  --padding-l: 40px;
+  --spacing-500: 40px;
+  --spacing-300: 24px;
+  --spacing-200: 16px;
 
-  --border-radius: 1.33rem;
+  --border-radius: 20px;
 }
 
 .flexbox-center {
+  align-items: center;
+  background-color: var(--color-slate-300);
   display: flex;
   flex-direction: column;
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-normal);
   justify-content: center;
-  align-items: center;
-  font-size: var(--font-size);
-  background-color: var(--color-slate-300);
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  min-height: 100vh;
 }
 
-.card {
-  width: 320px;
-  height: 499px;
-
-  padding: var(--padding-d);
-  padding-bottom: var(--padding-l);
-
-  border-radius: var(--border-radius);
-
+.qr-card {
   background-color: var(--color-white);
-
-  position: relative;
-
+  border-radius: var(--border-radius);
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  padding: var(--spacing-200);
+  padding-bottom: var(--spacing-500);
+  margin-bottom: calc(10vw + var(--spacing-500));
+  position: relative;
+  width: 320px;
+
+  & div {
+    border-radius: calc(var(--border-radius) / 2);
+  }
 }
 
-.card-img-container {
-  width: 100%;
+.qr-card-img {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  
+  img {
+    width: 100%;
+    display: block;
+    object-position: center;
+  }
 }
 
-.card-img {
-  width: 100%
+.card-content {
+  padding-inline: var(--spacing-200);
+  color: var(--color-slate-500);
+  text-align: center;
+
+  .call-out {
+    color: var(--color-slate-900);
+    font-weight: var(--font-bold);
+    font-size: var(--text-size-strong);
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
 }
