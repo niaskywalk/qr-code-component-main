@@ -73,15 +73,13 @@ body {
   max-width: 320px;
   width: 100%;
 
-  & div {
-    border-radius: calc(var(--border-radius) / 2);
-  }
 }
 
 .qr-card-img {
   aspect-ratio: 1 / 1;
+  border-radius: calc(var(--border-radius) / 2);
   overflow: hidden;
-  
+
   img {
     width: 100%;
     display: block;
