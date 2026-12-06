@@ -4,14 +4,35 @@ This is my solution to the [QR code component challenge on Frontend Mentor](http
 
 ## Table of contents
 
+## Table of contents
+
 - [Overview](#overview)
   - [Screenshots](#screenshots)
   - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
+- [My Process](#my-process)
+  - [Built With](#built-with)
+- [Behind the Code](#behind-the-code)
+  - [01 — From Figma to CSS: Working with Design Tokens](#01--from-figma-to-css-working-with-design-tokens)
+  - [02 — When 320 Pixels Isn't 320 Pixels](#02--when-320-pixels-isnt-320-pixels)
+  - [03 — Taking Control of Spacing](#03--taking-control-of-spacing)
+    - [Physical vs. Logical Properties](#physical-vs-logical-properties)
+    - [When 16 + 16 = 16](#when-16--16--16)
+    - [Letting CSS Do a Little Math](#letting-css-do-a-little-math)
+  - [04 — Looking Right Isn't the Same as Being Right](#04--looking-right-isnt-the-same-as-being-right)
+    - [Giving Our Containers a Purpose](#giving-our-containers-a-purpose)
+    - [Working with the HTML We Already Have](#working-with-the-html-we-already-have)
+  - [05 — Making the Most of an Automated Code Review](#05--making-the-most-of-an-automated-code-review)
+    - [Not All Feedback Is Created Equal](#not-all-feedback-is-created-equal)
+    - [A Little More Thought Behind the Commit](#a-little-more-thought-behind-the-commit)
+    - [Rethinking the README](#rethinking-the-readme)
+- [Looking Ahead](#looking-ahead)
+- [Useful Resources & Further Reading](#useful-resources--further-reading)
+  - [Design Tokens & CSS Custom Properties](#design-tokens--css-custom-properties)
+  - [The CSS Box Model & Responsive Sizing](#the-css-box-model--responsive-sizing)
+  - [Spacing, Logical Properties & CSS Math](#spacing-logical-properties--css-math)
+  - [Semantic HTML & Accessibility](#semantic-html--accessibility)
+  - [Git & Development Practices](#git--development-practices)
+  - [The Original Challenge](#the-original-challenge)
 - [Author](#author)
 
 ## Overview
