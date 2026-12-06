@@ -100,5 +100,11 @@ body {
     font-size: var(--text-size-strong);
     line-height: 1.2;
     letter-spacing: 0;
+    margin-top: var(--spacing-300);
+    margin-bottom: var(--spacing-200);
+  }
+  p {
+    margin-block: var(--spacing-200) 0;
+    padding: 0;
   }
 }
