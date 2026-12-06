@@ -45,7 +45,7 @@ I like to use CSS custom properties (variables) when I can. I converted the styl
 - CSS native nesting
 - Flexbox
 
-### Behind the Code
+## Behind the Code
 
 When I first started this challenge in November 2025, design tokens were relatively new to me. Returning to the project in November 2026 gave me an opportunity to revisit my implementation, refine my development practices, and explore how even a small component can benefit from a more intentional approach to coding.
 
@@ -300,7 +300,204 @@ If I decide to change the card's border radius later, the image radius will adju
 
 This brings us back to one of the things I like about working with design tokens: we can establish relationships between values instead of managing every value independently.
 
-**Takeaway:** Spacing isn't just about the numbers we assign to elements. Understanding browser defaults, layout behavior, and the relationships between our design values gives us much more control over how those elements fit together.
+✅**Takeaway:** Spacing isn't just about the numbers we assign to elements. Understanding browser defaults, layout behavior, and the relationships between our design values gives us much more control over how those elements fit together.
+
+---
+
+### 04 — Looking Right Isn't the Same as Being Right
+
+One of the things I love about CSS is that we can make almost anything look like almost anything else.
+
+We can make a link look like a button, a paragraph look like a heading, or a simple `div` look like an entire interactive component.
+
+Visually, we might not even be able to tell the difference.
+
+But there's a little more going on behind the scenes.
+
+In my original implementation of the QR card, I used a paragraph for the primary message and styled it to look like a heading.
+
+```html
+<p class="call-out">
+  Improve your front-end skills by building projects
+</p>
+```
+
+I gave it a larger font size, a heavier font weight, and a darker color.
+
+It certainly looked like a heading.
+
+The problem? It wasn't one.
+
+While someone looking at the page could easily recognize this text as the primary heading, the HTML itself wasn't communicating that information.
+
+Fortunately, the solution was fairly straightforward.
+
+```html
+<h1 class="call-out">
+  Improve your front-end skills by building projects
+</h1>
+```
+
+Since I was already using a class to style the element, much of the existing CSS could remain unchanged. I just needed to account for the different browser defaults, which we explored in the previous article.
+
+A small change in the HTML, but a meaningful change in the structure of the document.
+
+#### Giving Our Containers a Purpose
+
+The same idea applies to the containers we use throughout a website.
+
+The original version of this page relied primarily on `div` elements. While there's nothing inherently wrong with a `div`, it doesn't tell us much about the purpose of the content inside it.
+
+For a page as simple as this one, we can establish a meaningful document structure with just a few changes.
+
+```html
+<body class="flexbox-center">
+
+  <main class="qr-card">
+    <!-- Primary component content -->
+  </main>
+
+  <footer class="attribution">
+    <!-- Project attribution -->
+  </footer>
+
+</body>
+```
+
+Now we have a `main` element that identifies the primary content of the page and a `footer` that identifies the supporting attribution content.
+
+Nothing about the visual design needs to change, but the document itself is communicating a little more information.
+
+These elements also provide landmarks that assistive technologies can use to help users navigate a page.
+
+Of course, navigating a website with a single QR card isn't particularly complicated. But imagine applying the same principles to a website with navigation menus, sidebars, multiple sections, articles, and other content.
+
+Establishing meaningful structure becomes increasingly important as our websites grow.
+
+#### Working with the HTML We Already Have
+
+Something worth remembering is that we don't always need to reach for additional tools or attributes to improve accessibility.
+
+HTML already provides a considerable vocabulary for describing the purpose of our content.
+
+An `h1` is a heading. A `button` is an interactive control. A `nav` identifies a section of navigation links.
+
+When we use these elements according to their intended purposes, we can take advantage of the semantics and, where applicable, the built-in behaviors that browsers already provide.
+
+Why recreate something that the browser already knows how to do?
+
+✅**Takeaway:** CSS allows us to control how our content looks, while semantic HTML helps communicate what our content actually is. Paying attention to both makes for a more meaningful and accessible website.
+
+---
+
+### 05 — Making the Most of an Automated Code Review
+
+So, I've finished my little QR code component. It looks good, it works, I've written my README, and I've submitted it to Frontend Mentor.
+
+And then comes the automated review.
+
+An overall score of 8 out of 10.
+
+Well... apparently, we're not quite finished here! 😅
+
+I'll admit that my initial reaction to some of the feedback was a little bit of frustration. This is a relatively simple component, after all, and I was quite happy to check it off my list and move on to the next challenge.
+
+But after revisiting the feedback, I found that it provided some interesting opportunities to explore not only the code itself, but also how I approach development and documentation.
+
+In fact, several of the topics in the previous articles came directly from this review.
+
+#### Not All Feedback Is Created Equal
+
+One of the things I find interesting about automated code reviews is the variety of feedback they can provide.
+
+Some recommendations identify actual problems. Others suggest alternative approaches, point out potential accessibility concerns, or encourage better development practices.
+
+For this project, I found it helpful to think about the feedback in terms of what it was trying to accomplish.
+
+| Area | Example |
+|---|---|
+| Functionality | Correcting a mismatched CSS custom property name |
+| Responsive design | Allowing the card to shrink on smaller screens |
+| Accessibility | Introducing semantic headings and landmarks |
+| Maintainability | Using more intentional CSS selectors |
+| Documentation | Including practical code examples in the README |
+| Development workflow | Writing more descriptive Git commit messages |
+
+The mismatched custom property was a genuine bug. The responsive sizing issue was something that could affect the appearance of the component. Both were well worth addressing.
+
+Other recommendations, such as improving my documentation and commit messages, were less about the component itself and more about the way I work.
+
+Those are two rather different things, but both have value.
+
+#### A Little More Thought Behind the Commit
+
+Git commit messages are something that can easily become an afterthought, especially when working on small projects.
+
+We make a few changes, everything looks good, and off we go.
+
+```text
+Updated CSS
+```
+
+That tells us something changed, but not much about what changed or why.
+
+Compare that with:
+
+```text
+fix: correct typography token reference
+```
+
+Or:
+
+```text
+fix: prevent card overflow on narrow viewports
+```
+
+Without opening the files or comparing the changes, we already have a better idea of what the developer was trying to accomplish.
+
+This becomes especially useful when returning to a project after an extended period of time. Considering that I returned to this particular project a year after starting it, there's a certain irony in that recommendation!
+
+It also encourages me to think a little more about how I group changes together. A functional correction, a visual adjustment, and an update to the README don't necessarily need to live in the same commit.
+
+Rather than rewriting the history of this project, I'd like to carry these practices forward as I continue working through the challenges.
+
+#### Rethinking the README
+
+Another recommendation was to include more practical examples in my documentation.
+
+My original README explained what I had built, what technologies I had used, and some of the things I had explored during development.
+
+It did what a README was supposed to do.
+
+But what if it could do a little more?
+
+Rather than simply listing the techniques I used, why not explore those techniques? Why not talk about the decisions behind the code, the little mistakes along the way, and some of the interesting things we can do with CSS?
+
+And, well, here we are!
+
+What started as an exercise in building a simple QR code component has turned into a small collection of articles exploring design tokens, responsive sizing, CSS layout behavior, and semantic HTML.
+
+I'm rather looking forward to seeing what other topics emerge as I work through the remaining Frontend Mentor challenges.
+
+✅**Takeaway:** An automated code review doesn't have to be a checklist of things to fix or a score to improve. It can also be an opportunity to revisit our decisions, refine our development habits, and occasionally discover something worth sharing.
+
+---
+
+## Looking Ahead
+
+Who knew there was this much to talk about when building a little card with a QR code?
+
+When I started working through the Frontend Mentor challenges, I wasn't necessarily looking to relearn HTML and CSS from the beginning. I was looking for an opportunity to revisit familiar concepts, explore some newer ones, refine my development practices, and build a better habit of documenting my work.
+
+One of the things I enjoy about frontend development is that there always seems to be another way to approach a problem. CSS in particular continues to evolve, and techniques that once required complicated workarounds can sometimes be accomplished with just a few lines of code.
+
+These smaller projects provide a nice opportunity to experiment with those ideas without the constraints of a larger production website.
+
+As I continue through the challenges, I'd like to build upon the topics explored here, revisit them when appropriate, and hopefully discover a few more interesting things along the way.
+
+On to the next challenge! ✊
+
+---
 
 ## Useful Resources & Further Reading
 
