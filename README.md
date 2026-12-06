@@ -4,8 +4,6 @@ This is my solution to the [QR code component challenge on Frontend Mentor](http
 
 ## Table of contents
 
-## Table of contents
-
 - [Overview](#overview)
   - [Screenshots](#screenshots)
   - [Links](#links)
