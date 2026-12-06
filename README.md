@@ -46,9 +46,15 @@ I like to use CSS custom properties (variables) when I can. I converted the styl
 
 ### What I learned
 
-When I first started this project in **November 2025**, design tokens were new to me. They gave me a more structured way to work with the values provided in a design file instead of scattering those values throughout my CSS.
+When I first started this project in **November 2025**, design tokens were new to me. They introduced a more structured way to work with values from a design file rather than scattering individual values throughout my CSS.
 
-When I returned to the challenge in **November 2026**, I wanted a straightforward coding exercise. I refined the page and revisited the tokens I had pulled from the Figma file, making the implementation cleaner and more consistent.
+When I returned to the challenge in **November 2026**, I wanted a straightforward coding exercise. I took the opportunity to refine the page, revisit the tokens from the Figma file, and make the implementation cleaner and more consistent.
+
+I organized the CSS custom properties in `:root` according to how I prefer to work, keeping primary colors near the top and grouping typography and less frequently used values farther down.
+
+I also experimented with using `calc()` to make certain elements respond more consistently to changes in screen size. For example, I used it to adjust the positioning of the attribution line I added to the page.
+
+Overall, this was less about learning new CSS techniques and more about revisiting an earlier project, refining my approach to design tokens, and improving the consistency of my code.
 
 ### Continued development
 
