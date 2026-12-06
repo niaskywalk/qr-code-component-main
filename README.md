@@ -59,9 +59,10 @@ I like to use CSS custom properties (variables) when I can. I converted the styl
 ### Built with
 
 - Semantic HTML5 markup
-- CSS custom tokens
+- CSS custom properties
 - CSS logical properties
 - CSS native nesting
+- Design tokens
 - Flexbox
 
 ## Behind the Code
